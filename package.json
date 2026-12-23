@@ -1,0 +1,7 @@
+{
+  "name": "sterlingwork-crm",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/db.test.mjs" },
+  "devDependencies": { "@electric-sql/pglite": "0.6.4" }
+}
